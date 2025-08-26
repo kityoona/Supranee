@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="https://www.iconpacks.net/icons/1/free-heart-icon-431-thumb.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>ส่งให้ ปุ๊ก สุปราณี ฮู้ทรง</title>
+  </head>
+  <body>
+    <!-- หน้าแรก -->
+    <div id="mainPage" class="container">
+      <span class="title">คนเกิดวันอังคารคิดถึงคนเกิดวันอาทิตย์มั้ยยย?</span>
+      <img id="mainImage" src="dy.jpg" alt="Do you?" />
+
+      <!-- ปุ่มกด -->
+      <div class="button-container">
+        <button
+          id="noButton"
+          class="button"
+          onmouseover="changeImage('jib.jpg')"
+          onmouseout="resetImage()"
+          onclick="handleNoClick()"
+        >
+          ม่ายเคยคิดถึงเล๊ยยย
+        </button>
+        <button
+          id="loveButton"
+          class="button"
+          onmouseover="changeImage('lld.jpg')"
+          onmouseout="resetImage()"
+          onclick="handleNoClick()"
+          onclick="showPage('lovePage')"
+        >
+          คิดถึงที่ซู๊ดดดด
+        </button>
+      </div>
+    </div>
+
+    <!-- หน้ากด รักกกก -->
+    <div id="lovePage" class="container hidden">
+      <h1>รู้แล้ววว คนเกิดวันอาทิตย์ก็คิดถึงเหมือนกัน</h1>
+      <img src="love.gif" alt="Love You" />
+    </div>
+
+    <!-- หน้าถ้ายังจะกด No เรื่อยๆ  -->
+    <div id="noPage" class="container hidden">
+      <img src="ccc.jpg" alt="Die" />
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
